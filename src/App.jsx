@@ -20,8 +20,12 @@ function App() {
     "Socket.IO",
     "Git",
     "GitHub",
-    "Bootstrap",
-    "Tailwind CSS",
+    // "Bootstrap",
+    // "Tailwind CSS",
+    "Redis",
+    // "Tailwind CSS",
+
+
   ];
 
   const projects = [
