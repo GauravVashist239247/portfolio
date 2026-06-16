@@ -3,6 +3,8 @@ import { useState } from "react";
 import socketImg from "../public/socketImg.png"
 import jobPortalImg from "../public/jobPortal.png"
 import productImg from "../public/productMgmt.png"
+import ms4 from "../public/4ms.png"
+import ms700 from "../public/700ms.png"
 // import socketImg from "/resume.pdf"
 
 function App() {
@@ -51,6 +53,18 @@ function App() {
         "Created scalable e-commerce backend with products, carts, orders and JWT security.",
     },
   ];
+
+
+  const optimizes = [
+    {
+      img: ms700,
+      title: "Before Optimize",
+    },
+    {
+      img: ms4,
+      title: "After Optimize",
+    },
+  ]
 
   const bgColor = darkMode ? "bg-gray-950" : "bg-gray-100";
   const textColor = darkMode ? "text-white" : "text-black";
@@ -200,8 +214,57 @@ function App() {
         </div>
       </section>
 
+      {/* optimising */}
+
+
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <h2 className="text-4xl font-bold text-center mb-12">
+          Redis Performance Optimization
+        </h2>
+
+        <div className="grid md:grid-cols-2 gap-8">
+
+          {optimizes.map((optimize, index) => (
+            <div
+              key={index}
+              className={`${cardColor} rounded-2xl overflow-hidden shadow-xl hover:scale-105 transition duration-300`}
+            >
+              <div className="p-5 border-b border-gray-700">
+                <h3 className="text-2xl font-bold text-center">
+                  {optimize.title}
+                </h3>
+              </div>
+
+              <div className="p-4">
+                <img
+                  src={optimize.img}
+                  alt={optimize.title}
+                  className="w-full rounded-xl object-cover"
+                />
+              </div>
+            </div>
+          ))}
+
+        </div>
+
+        <div className={`${cardColor} mt-10 p-6 rounded-2xl shadow-xl`}>
+          <h3 className="text-2xl font-bold mb-4">
+            Optimization Result 🚀
+          </h3>
+
+          <p className="text-lg leading-8">
+            Improved API response time from
+            <span className="text-red-500 font-bold"> 700ms </span>
+            to
+            <span className="text-green-500 font-bold"> 4ms </span>
+            by implementing Redis caching. Reduced database queries,
+            improved scalability, and significantly enhanced user experience.
+          </p>
+        </div>
+      </section>
+
       {/* Education */}
-      <section className="max-w-6xl mx-auto px-6 py-16">
+      <section className="max-w-6xl mx-auto px-6 py-16" >
         <h2 className="text-4xl font-bold mb-8 text-center">
           Education
         </h2>
@@ -219,16 +282,16 @@ function App() {
 
           <p>2023 - Present</p>
         </div>
-      </section>
+      </section >
 
       {/* Footer */}
       <footer className={`${cardColor} text-center py-8 mt-10`}>
         <p>
           © 2026 Gaurav Vashist | Backend Developer Portfolio
         </p>
-      </footer>
+      </footer >
 
-    </div>
+    </div >
   );
 }
 
