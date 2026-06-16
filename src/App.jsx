@@ -280,7 +280,7 @@ function App() {
 
           <p>Maharshi Dayanand University</p>
 
-          <p>2023 - Present</p>
+          <p>2023 - 2026</p>
         </div>
       </section >
 
