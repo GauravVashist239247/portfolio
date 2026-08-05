@@ -1,10 +1,10 @@
-
 import { useState } from "react";
 import socketImg from "../public/socketImg.png"
 import jobPortalImg from "../public/jobPortal.png"
 import productImg from "../public/productMgmt.png"
 import ms4 from "../public/4ms.png"
 import ms700 from "../public/700ms.png"
+import faridabadGoldImg from "../public/faridabadGold.png"
 // import socketImg from "/resume.pdf"
 
 function App() {
@@ -31,6 +31,13 @@ function App() {
   ];
 
   const projects = [
+    {
+      img: faridabadGoldImg,
+      title: "Faridabad Gold Buyers — Client Website",
+      link: "https://faridabadgoldbuyers.com",
+      description:
+        "Designed and developed a business website for a local gold buying client, delivered as a freelance project.",
+    },
     {
       img: socketImg,
       title: "Backend System with REST & WebSockets",
@@ -102,7 +109,7 @@ function App() {
         <p className="max-w-4xl mx-auto mt-8 text-lg leading-8">
           Detail-oriented BCA student with hands-on experience in backend
           development and MERN stack applications. Skilled in Node.js,
-          Express.js, MongoDB, JavaScript, and React.js with strong knowledge
+          Express.js, MongoDB, JavaScript , and React.js with strong knowledge
           of RESTful API development.
         </p>
 
@@ -188,7 +195,14 @@ function App() {
               className={`${cardColor} rounded-xl shadow-lg overflow-hidden`}
             >
               <div className="h-48 bg-gray-300 flex items-center justify-center text-black">
-                <img src={project.img} />
+                {project.img ? (
+                  <img
+                    src={project.img}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <span className="font-semibold">🌐 Live Site</span>
+                )}
               </div>
 
               <div className="p-6">
@@ -285,7 +299,7 @@ function App() {
       </section >
 
       {/* Footer */}
-      <footer className={`${cardColor} text-center py-8 mt-10`}>
+      <footer className={`${cardColor} text-center py -8 mt-10`}>
         <p>
           © 2026 Gaurav Vashist | Backend Developer Portfolio
         </p>
@@ -296,4 +310,3 @@ function App() {
 }
 
 export default App;
-
